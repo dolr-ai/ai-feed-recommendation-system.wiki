@@ -1,7 +1,3 @@
-# Knowledge Transfer: Recsys
-
----
-
 ## 1. System Overview
 
 **What it does:** Serves personalized short-video recommendations to users. Each API call returns ~100 videos mixed from popularity-ranked content, fresh uploads, followed-user content, and user-generated content (UGC).
